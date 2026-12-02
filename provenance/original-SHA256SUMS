@@ -1,0 +1,10 @@
+6740b57ef0c3d0d5c36bc885262f57df31a035794f8c14a4139286802817121c  ./README.md
+dc140737fede0165e452ec9652551c5ea225fcd09c4d381e164d26afe41fd137  ./application-source-pins.json
+44f317554e900b3864074cc1d3512fc40b050f07487b382d1d75cc90172154e4  ./apply-local.sh
+fa1e010ec27caf31689c9454b2434e630839b63e5bc3266f6c0a2b450c991758  ./evidence/authoring-report.json
+5bf5062a797d5e18cfafd75494b8752f765c76b421169d65d2cdfcd49f0599ac  ./evidence/v45-v46-regression.log
+c151417d0ec70aa23e24d56b01a74e4486f83b2ef93359877fc60d91ca58298f  ./evidence/v48-custody-tests.log
+b6b1605e4f220446569447d46f9d67fd0dbe093d204c3670c5676fae81e549fe  ./overlay/server/src/ghost-v4-private/v48-custody.mjs
+1978dbb62e0ba0bdbd79e9ec7615d6efd96ed059949264257a8a3a04ecb6e243  ./overlay/server/src/ghost-v4-private/v48-local-plan.mjs
+d4caa2906aa0456bd6e1a125a761702d285b6fe647fbb597436f01ad786df1e2  ./overlay/tests/ghost-v4/v48-custody.test.mjs
+6771fd717296d43657dc4f940ee5e08934a0f14f50e77cf361b1f4e29b1a963b  ./sdk-content-pins.json

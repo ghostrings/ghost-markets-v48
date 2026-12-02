@@ -1,0 +1,20 @@
+{
+  "archive_sha256": "2a4c3ae0e189bb054f15d41f1174d1493095b5082ad44604e4fef5853bd957c6",
+  "original_manifest_entries": 10,
+  "preserved_original_files": [
+    "application-source-pins.json",
+    "apply-local.sh",
+    "evidence/authoring-report.json",
+    "evidence/v45-v46-regression.log",
+    "evidence/v48-custody-tests.log",
+    "overlay/server/src/ghost-v4-private/v48-custody.mjs",
+    "overlay/server/src/ghost-v4-private/v48-local-plan.mjs",
+    "overlay/tests/ghost-v4/v48-custody.test.mjs",
+    "sdk-content-pins.json"
+  ],
+  "replaced_original_files": [
+    "README.md",
+    "SHA256SUMS"
+  ],
+  "note": "All 10 original manifest entries were verified before packaging. The original README was replaced; the original manifest is retained as provenance."
+}

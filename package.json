@@ -1,0 +1,15 @@
+{
+  "name": "ghost-markets-v48",
+  "version": "0.4.8",
+  "private": true,
+  "type": "module",
+  "description": "GHOST Markets V4.8 SDK custody source integration and offline host checks",
+  "engines": { "node": ">=22.16.0" },
+  "scripts": {
+    "start": "node scripts/demo.mjs",
+    "test": "node scripts/test.mjs",
+    "verify": "node scripts/verify.mjs",
+    "check": "npm run verify && npm test && npm start",
+    "install:overlay": "bash apply-local.sh"
+  }
+}

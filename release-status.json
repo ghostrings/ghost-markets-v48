@@ -1,0 +1,13 @@
+{
+  "release": "0.4.8",
+  "scope": "ADDITIVE_SOURCE_INTEGRATION_WITH_OFFLINE_HOST_HARNESS",
+  "production": "BLOCKED",
+  "actualSdkExecution": "NOT_VERIFIED",
+  "liveLedger": "NOT_VERIFIED",
+  "browserWallet": "NOT_VERIFIED",
+  "applicationTypecheck": "NOT_VERIFIED",
+  "interruptedLedgerRecovery": "NOT_VERIFIED",
+  "offlineHarnessUsesTestDoubles": true,
+  "overlaySourceModified": false,
+  "priorRegressionEvidence": "SUPPLIED_LOG_NOT_RERUN"
+}

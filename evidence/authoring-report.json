@@ -1,0 +1,19 @@
+{
+  "scope": "SOURCE_INTEGRATION_ONLY",
+  "new_host_tests": {
+    "passed": 22,
+    "failed": 0,
+    "test_doubles": true
+  },
+  "prior_application_tests": {
+    "passed": 56,
+    "failed": 0
+  },
+  "node": "22.16.0",
+  "sdk_contracts": "INSPECTED_UPLOADED_DISTRIBUTIONS",
+  "actual_sdk_execution": "NOT_EXERCISED",
+  "live_ledger": "NOT_EXERCISED",
+  "real_browser_wallet": "NOT_EXERCISED",
+  "original_ember_controls": "UNCHANGED",
+  "production": "BLOCKED"
+}

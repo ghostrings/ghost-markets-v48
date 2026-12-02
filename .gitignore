@@ -1,0 +1,12 @@
+node_modules/
+coverage/
+.env
+.env.*
+*.pem
+*.key
+*.tgz
+*.log.local
+private/
+checkpoints/
+vault/
+.DS_Store

@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: scoped holder combines both SDK backends, then destroys copies
+ok 1 - scoped holder combines both SDK backends, then destroys copies
+  ---
+  duration_ms: 2.141267
+  type: 'test'
+  ...
+# Subtest: callback rejection still destroys all copies
+ok 2 - callback rejection still destroys all copies
+  ---
+  duration_ms: 0.642268
+  type: 'test'
+  ...
+# Subtest: partial initialization failure destroys prior allocations
+ok 3 - partial initialization failure destroys prior allocations
+  ---
+  duration_ms: 0.216917
+  type: 'test'
+  ...
+# Subtest: wrong viewing identity refused before key construction
+ok 4 - wrong viewing identity refused before key construction
+  ---
+  duration_ms: 0.195755
+  type: 'test'
+  ...
+# Subtest: wrong reserve owner refused
+ok 5 - wrong reserve owner refused
+  ---
+  duration_ms: 0.20543
+  type: 'test'
+  ...
+# Subtest: wrong reserve nullifier refused
+ok 6 - wrong reserve nullifier refused
+  ---
+  duration_ms: 0.169144
+  type: 'test'
+  ...
+# Subtest: nonfixture record and already spent checkpoint refused
+ok 7 - nonfixture record and already spent checkpoint refused
+  ---
+  duration_ms: 0.688428
+  type: 'test'
+  ...
+# Subtest: wrong SDK zero key refused and destroyed
+ok 8 - wrong SDK zero key refused and destroyed
+  ---
+  duration_ms: 0.34469
+  type: 'test'
+  ...
+# Subtest: holder identity mismatch refuses and destroys copies
+ok 9 - holder identity mismatch refuses and destroys copies
+  ---
+  duration_ms: 0.478391
+  type: 'test'
+  ...
+# Subtest: SDK planner account facade issues only finalized account reads
+ok 10 - SDK planner account facade issues only finalized account reads
+  ---
+  duration_ms: 0.698193
+  type: 'test'
+  ...
+# Subtest: absent account returns undefined
+ok 11 - absent account returns undefined
+  ---
+  duration_ms: 0.259892
+  type: 'test'
+  ...
+# Subtest: malformed local response refused
+ok 12 - malformed local response refused
+  ---
+  duration_ms: 0.412521
+  type: 'test'
+  ...
+# Subtest: cancellation before account request
+ok 13 - cancellation before account request
+  ---
+  duration_ms: 0.179711
+  type: 'test'
+  ...
+# Subtest: fixed plan matches exact private preview and exposes summary only
+ok 14 - fixed plan matches exact private preview and exposes summary only
+  ---
+  duration_ms: 0.442947
+  type: 'test'
+  ...
+# Subtest: changed output amount and ordering refused
+ok 15 - changed output amount and ordering refused
+  ---
+  duration_ms: 1.216954
+  type: 'test'
+  ...
+# Subtest: public leg mismatch and duplicate nullifiers refused
+ok 16 - public leg mismatch and duplicate nullifiers refused
+  ---
+  duration_ms: 0.256466
+  type: 'test'
+  ...
+# Subtest: wrong economic preview and wrong tree refused
+ok 17 - wrong economic preview and wrong tree refused
+  ---
+  duration_ms: 0.295326
+  type: 'test'
+  ...
+# Subtest: both operator entry points refuse nonlocal scope before imports
+ok 18 - both operator entry points refuse nonlocal scope before imports
+  ---
+  duration_ms: 0.367013
+  type: 'test'
+  ...
+# Subtest: SDK fetch allows fixed local read and denies ledger mutation
+ok 19 - SDK fetch allows fixed local read and denies ledger mutation
+  ---
+  duration_ms: 24.808361
+  type: 'test'
+  ...
+# Subtest: SDK fetch denies remote origin, credentials and alternate ports
+ok 20 - SDK fetch denies remote origin, credentials and alternate ports
+  ---
+  duration_ms: 0.823792
+  type: 'test'
+  ...
+# Subtest: SDK fetch permits pinned local proof service with redirects refused
+ok 21 - SDK fetch permits pinned local proof service with redirects refused
+  ---
+  duration_ms: 0.807156
+  type: 'test'
+  ...
+# Subtest: ring-specific SDK reads route to separate pinned ring indexer
+ok 22 - ring-specific SDK reads route to separate pinned ring indexer
+  ---
+  duration_ms: 5.296462
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 126.159812
